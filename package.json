@@ -1,0 +1,13 @@
+{
+  "name": "festie-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Auto WhatsApp messaging for Festie",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.5.0",
+    "node-fetch": "^2.6.7"
+  }
+}
