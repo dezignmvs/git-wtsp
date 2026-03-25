@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: festie-whatsapp-api
+    env: docker
+    plan: free
+    region: singapore # Change to your nearest region
+    envVars:
+      - key: API_TOKEN
+        value: festie123 # You can change this
