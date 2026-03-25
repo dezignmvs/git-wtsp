@@ -85,6 +85,7 @@ async function runWhatsAppAutomation() {
                     alertSentAt: admin.firestore.FieldValue.serverTimestamp()
                 });
             }
+            
         }
     } catch (err) { console.error("Automation Logic Error:", err); }
 }
